@@ -3,27 +3,29 @@ class Brok < Formula
   homepage "https://brokspace.org"
   license any_of: ["MIT", "Apache-2.0"]
 
+  depends_on "brokspace/brok/brok-agent"
+
   on_macos do
     on_arm do
-      url "https://github.com/brokspace/brok/releases/download/v0.13.2/brok-macos-aarch64", using: :nounzip
-      sha256 "ddbd30d83cd3b69549b040a19dd6825f96a7956223e86954d0a08acfbccac58b"
+      url "https://github.com/brokspace/brok/releases/download/v0.13.3/brok-macos-aarch64", using: :nounzip
+      sha256 "11a2ff820b2b5ac35ef788e73b52fb5b20521090af85fd18b631a1bd3c858288"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok/releases/download/v0.13.2/brok-macos-x86_64", using: :nounzip
-      sha256 "f03f99b55755548848ddbcf602ef5de07c5cac05538246ed79b15f4e9229c7b3"
+      url "https://github.com/brokspace/brok/releases/download/v0.13.3/brok-macos-x86_64", using: :nounzip
+      sha256 "acb978aa096c298c263ab1631ded8849e4274bef6a42b4f9c20e677d3d2c1fab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brokspace/brok/releases/download/v0.13.2/brok-linux-aarch64", using: :nounzip
-      sha256 "7d51346ac8453096d30674be04c8f5e0efbef23deff80150e94657829c651754"
+      url "https://github.com/brokspace/brok/releases/download/v0.13.3/brok-linux-aarch64", using: :nounzip
+      sha256 "2863b56d1880f97b10d4f5688b62803be45ceefddafe4193a429d2fee17d250e"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok/releases/download/v0.13.2/brok-linux-x86_64", using: :nounzip
-      sha256 "aa3270cc695f9c55d7acbffcf91ae65054bc699588770acf1c6fb1e36d634f4b"
+      url "https://github.com/brokspace/brok/releases/download/v0.13.3/brok-linux-x86_64", using: :nounzip
+      sha256 "7ac765ac9d73d1c393da898dddcb5298c5fe2c719b72243313ca3975ecd19478"
     end
   end
 
