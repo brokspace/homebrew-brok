@@ -4,11 +4,11 @@ Thanks for helping. This repository only holds the Homebrew formulae for `brok` 
 
 ## Formulae are generated
 
-`Formula/*.rb` is produced by `scripts/update-homebrew-tap.py` in `brokspace/brok` (workflow **Update Homebrew tap**). Do not edit a formula by hand to bump a version or a checksum: the next run overwrites it.
+`Formula/*.rb` is produced by `scripts/update-homebrew-tap.py` in `brokspace/brok` (workflow **Update Homebrew tap**, called by **Publish packages**). Do not edit a formula by hand to bump a version or a checksum: the next run overwrites it.
 
 | You want to... | Do this |
 |---|---|
-| Release a new version | A maintainer runs **Update Homebrew tap** in `brokspace/brok` with the two release tags. It opens the PR here. |
+| Release a new version | Nothing to do here: **Publish packages** in `brokspace/brok` opens the PR after the release, and it merges when `tests` passes. To run it now: `gh workflow run publish-packages.yml -R brokspace/brok`. |
 | Change how formulae are written (description, test block, caveats) | Open the pull request against the generator in `brokspace/brok`, not here. |
 | Fix this repository (CI, README, docs) | Open a pull request here, as below. |
 | Report a broken install | [Open an issue](https://github.com/brokspace/homebrew-brok/issues) with your OS, `brew --version` and the output of `brew install --verbose brokspace/brok/brok`. |
@@ -30,7 +30,11 @@ Thanks for helping. This repository only holds the Homebrew formulae for `brok` 
 
 ## Reviewing a generated formula PR
 
-A PR titled `chore: update Homebrew formulae (vX, vY)` should change only versions, URLs and SHA-256 values. Check that the tags match the published releases, that `tests` is green, and that nothing else moved. Then squash merge.
+A PR titled `chore: update Homebrew formulae (vX, vY)` merges on its own when `tests` passes, without a review. It normally changes only versions, URLs and SHA-256 values; other changes come from the generator, and are reviewed in `brokspace/brok`.
+
+If it stays open, read the failing check. Fix the generator in `brokspace/brok` and run the workflow again, or squash merge by hand when `tests` is green and auto-merge could not be enabled.
+
+To hold a release back from Homebrew, disable **Publish packages** in `brokspace/brok` before releasing.
 
 ## Licence
 
