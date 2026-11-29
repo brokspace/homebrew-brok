@@ -15,7 +15,7 @@ Supported: macOS (Apple Silicon and Intel) and Linux (ARM64 and x86_64). On Wind
 
 ## How the formulae are updated
 
-Never edit `Formula/` by hand. After both releases are published, a maintainer runs **Actions → Update Homebrew tap** in `brokspace/brok` with the two tags. It regenerates `Formula/brok.rb` and `Formula/brok-agent.rb` from the release checksums and opens a pull request here; CI runs `brew style`, `brew audit` and a real install, and the PR is merged after review.
+Never edit `Formula/` by hand. **Publish packages** in `brokspace/brok` runs after every `brok` release, and every six hours to pick up a `brok-agent` release. When the formulae are behind, it regenerates `Formula/brok.rb` and `Formula/brok-agent.rb` from the release checksums and opens a pull request here, set to merge on its own: CI runs `brew style`, `brew audit` and a real install on Linux and macOS, and the pull request stays open if one fails.
 
 ## Contributing
 
