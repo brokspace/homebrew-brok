@@ -7,25 +7,25 @@ class Brok < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brokspace/brok/releases/download/v0.15.0/brok-macos-aarch64", using: :nounzip
-      sha256 "9b216d44d935efc64671eb6c02a1e6e06c0f7d3a58396c9d0c8c23e7f4cc48c8"
+      url "https://github.com/brokspace/brok/releases/download/v0.16.0/brok-macos-aarch64", using: :nounzip
+      sha256 "61fd410816067690732c42a86d6234af7dead701919f967d118d7852f6950af5"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok/releases/download/v0.15.0/brok-macos-x86_64", using: :nounzip
-      sha256 "6b8757accb58871af98e5f913a86d40cb2f21c19fd961e20fc81a3d990061ebc"
+      url "https://github.com/brokspace/brok/releases/download/v0.16.0/brok-macos-x86_64", using: :nounzip
+      sha256 "82573dc8620454b10dce1ff8678f8bc57380f67604730d19d7057eb5e9918974"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brokspace/brok/releases/download/v0.15.0/brok-linux-aarch64", using: :nounzip
-      sha256 "42f3ed293675eacf2f596f9ed1f89aaf343f9c47907efbb4171d4cab54dde9ea"
+      url "https://github.com/brokspace/brok/releases/download/v0.16.0/brok-linux-aarch64", using: :nounzip
+      sha256 "d63be7489bc54b80175b5bf68db929d740b8316329ddffd7b49537bf867f56f7"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok/releases/download/v0.15.0/brok-linux-x86_64", using: :nounzip
-      sha256 "1cd0fe3292ce149bff478fde0d17e227c62d8d00ad6af135899600434658cd68"
+      url "https://github.com/brokspace/brok/releases/download/v0.16.0/brok-linux-x86_64", using: :nounzip
+      sha256 "91eae11219dc35aa8263ac55d5a292c79a1ea359bc0c4b66281d609b4a5ef282"
     end
   end
 
