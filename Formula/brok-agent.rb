@@ -5,25 +5,25 @@ class BrokAgent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.1/brok-agent-macos-aarch64", using: :nounzip
-      sha256 "63db9338baeea799f8ce4bc04c44943ee8e76e1eada4d0219dfd9e2b32eca7b8"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.2/brok-agent-macos-aarch64", using: :nounzip
+      sha256 "804ee6edfd7c9485ee7ddaaaa2ec5a1b9887575bda17485225253c5ffa896192"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.1/brok-agent-macos-x86_64", using: :nounzip
-      sha256 "0197eac3f56f91744830493afdc72c5b7105749ad1eea48da1fd53e5b67cdc93"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.2/brok-agent-macos-x86_64", using: :nounzip
+      sha256 "60a97435210dacecf3b2fa0cbfa0877250f9d07a5028917d9405f30e4ab030a5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.1/brok-agent-linux-aarch64", using: :nounzip
-      sha256 "ca3df8834bdb8b60f7d3b29d09c7365e6ffeeac5ee9c0451bbac9d7b41334860"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.2/brok-agent-linux-aarch64", using: :nounzip
+      sha256 "ba9521861b6e4e680a642b346db3bec0936f11a14bb86c8a17d7bafed8bf6624"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.1/brok-agent-linux-x86_64", using: :nounzip
-      sha256 "86f3e85232c811d3f09b9ac93441f8708770a3c9dd97f9a17d34c1898fb0d6b1"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.11.2/brok-agent-linux-x86_64", using: :nounzip
+      sha256 "3a3222075ae6fee1a317e5e8274c379a6bc5d3847882d0ddd4766ceb47bbeb0c"
     end
   end
 
