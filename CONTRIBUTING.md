@@ -15,7 +15,7 @@ Thanks for helping. This repository only holds the Homebrew formulae for `brok` 
 
 ## Pull requests
 
-1. Fork the repository (maintainers can branch directly) and branch from `main`.
+1. Fork the repository (maintainers can branch directly) and branch from `main`. Fixes to this repository start with an [issue](https://github.com/brokspace/homebrew-brok/issues) unless they are typos or broken links; generated formula PRs are exempt. See [Pull requests start with an issue](https://github.com/brokspace/.github/blob/main/CONTRIBUTING.md#pull-requests-start-with-an-issue).
 2. Use [Conventional Commits](https://www.conventionalcommits.org/) for the commit and the PR title, for example `ci: pin the setup-homebrew action` or `docs: explain Linux support`. Agents add a `Co-Authored-By:` trailer.
 3. Open the pull request against `main`. `main` is protected: no direct pushes, no force pushes, one squash merge per PR.
 4. The `tests` workflow must pass on Linux and macOS: `brew style`, `brew audit --strict --online` and a real install with `brew test`. Run the same locally with:

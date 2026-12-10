@@ -1,6 +1,8 @@
 ## What and why
 
-<!-- One or two sentences. Link the issue if there is one. -->
+Closes #<issue-number> (or "generated formula PR")
+
+<!-- One or two sentences. Fixes to this repository start with an issue unless they are typos. -->
 
 ## Checklist
 
