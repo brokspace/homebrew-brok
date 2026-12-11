@@ -1,29 +1,29 @@
 class BrokAgent < Formula
   desc "Default Brokspace agent and shard runtime"
   homepage "https://brokspace.org"
-  license any_of: ["MIT", "Apache-2.0"]
+  license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.12.0/brok-agent-macos-aarch64", using: :nounzip
-      sha256 "519ddc4bb42affecef4111e264411a3e27ad53c9f172d58644e0083361c4b15d"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.13.0/brok-agent-macos-aarch64", using: :nounzip
+      sha256 "9061330f51153498e2926f6d598611a133a7bfd30d92b735c3a4ba536a4be165"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.12.0/brok-agent-macos-x86_64", using: :nounzip
-      sha256 "47d3123cfadafd78a911c1bbadd58c2827ed549b52ee4dbf8b230c82307ffa6a"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.13.0/brok-agent-macos-x86_64", using: :nounzip
+      sha256 "a55d831bb7a81b1531fd09e2c2e77fe5211afbe38bcadd3317015bc8c4c26a1a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.12.0/brok-agent-linux-aarch64", using: :nounzip
-      sha256 "a9f06dff6567a2415e3115862516afe594bee658536c53e6faadf2f87851a9c4"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.13.0/brok-agent-linux-aarch64", using: :nounzip
+      sha256 "d6d82f33f5f7462471ed48a6973dbcdfacfdce7b558430935402905ced904dbf"
     end
 
     on_intel do
-      url "https://github.com/brokspace/brok-agent/releases/download/v0.12.0/brok-agent-linux-x86_64", using: :nounzip
-      sha256 "dcd89c598ebc2558de6524aea3573f84e77926d6d0e390f1c25eab59ff2e2adf"
+      url "https://github.com/brokspace/brok-agent/releases/download/v0.13.0/brok-agent-linux-x86_64", using: :nounzip
+      sha256 "a04249cb21f12aa48cdef20f4faa31b76a0e446d2bfe5740b5fd78f1282b4245"
     end
   end
 
